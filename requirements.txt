@@ -1,0 +1,6 @@
+customtkinter>=5.2.0
+openai-whisper>=20231117
+Pillow>=10.0.0
+imageio>=2.31.0
+imageio-ffmpeg>=0.4.9
+yt-dlp>=2024.1.0
